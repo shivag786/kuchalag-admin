@@ -121,7 +121,7 @@ const OrderView = ({ onClose, selectedOrder }) => {
                         <div className="flex items-center">
                           {item.productId?.imageUrl && (
                             <img
-                              src={`${image_url}/>${item.productId.imageUrl[0]}`}
+                              src={`${image_url}/${item.productId.imageUrl[0]}`}
                               alt=""
                               className="w-10 h-10 object-cover rounded mr-2"
                             />
